@@ -19,3 +19,5 @@ Nouveau dossier/
 .DS_Store
 Thumbs.db
 node_modules/
+
+_to_delete/
