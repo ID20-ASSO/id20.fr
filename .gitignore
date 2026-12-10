@@ -1,0 +1,21 @@
+# Ne JAMAIS committer le backend Apps Script dans ce dépôt public
+# (il se colle dans l'éditeur Apps Script ; ses secrets vivent en Script Properties).
+*.gs
+ID20-AppsScript-Code*
+
+# Documents internes (non destinés à être servis sur id20.fr)
+ID20-cahier-des-charges.md
+id20-planning.html
+CHECKLIST-HUMAINE.md
+GUIDE-DEMARRAGE.md
+
+# Documents de l'association : PV, rapports, listes de membres (données personnelles)
+# → à ne JAMAIS publier sur le dépôt public
+ID20_*.pdf
+*.docx
+Nouveau dossier/
+
+# Divers
+.DS_Store
+Thumbs.db
+node_modules/

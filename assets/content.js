@@ -25,7 +25,7 @@ window.CONTENT = {
       kicker: "Boutique de jeux",
       nom:    "Ludotrotter",
       desc:   "2 soirées par mois et des séances spéciales. Situé place Lafayette, accessible en tram.",
-      url:    "https://www.billetweb.fr/planning-ludotrotter-angers",   // ← site de la boutique. Vide = pas de bouton affiché.
+      url:    "https://ludotrotter.fr/tournois/",   // ← site de la boutique. Vide = pas de bouton affiché.
     },
     cartepinte: {
       kicker: "Bar à jeux",
@@ -46,7 +46,7 @@ window.CONTENT = {
   // Contact (bas de l'accueil)
   contact: {
     intro:      "Le plus simple est de passer nous voir un mercredi soir, ou de nous écrire sur le Discord de l'association.",
-    discordUrl: "https://discord.gg/gqVeMtg38F",   // ← colle le lien d'invitation Discord (ex. https://discord.gg/abcdef). Vide = bouton inactif.
+    discordUrl: "https://discord.gg/HErJSsQvbb",   // ← colle le lien d'invitation Discord (ex. https://discord.gg/abcdef). Vide = bouton inactif.
     email:      "id20.asso@outlook.com",   // ← e-mail de contact (ex. contact@id20.fr). Vide = lien inactif.
   },
 

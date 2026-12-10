@@ -12,7 +12,7 @@
 /* ---- Le menu : UNE SEULE source pour tout le site ---- */
 const SITE_NAV = [
   { label: "L'association", href: "/" },
-  { label: "Adhérer",       href: "/#adhesion" },
+  { label: "Adhérer",       href: "/#adhesion", bind: "adhesion.url" },
   { label: "Planning MJ",   href: "/planning" },
 ];
 
@@ -76,7 +76,8 @@ function buildHeader(){
     // Les liens avec ancre (#) ne sont jamais marqués « page active »
     // pour éviter d'avoir deux entrées actives à la fois sur l'accueil.
     const active = (base===here && n.href.indexOf('#')===-1) ? ' aria-current="page"' : '';
-    return '<a class="navlink" href="'+n.href+'"'+active+'>'+esc(n.label)+'</a>';
+    const bind = n.bind ? ' data-href="'+n.bind+'"' : '';
+    return '<a class="navlink" href="'+n.href+'"'+bind+active+'>'+esc(n.label)+'</a>';
   }).join('');
   return '<div class="wrap">'+
     '<a class="brand" href="/"><img src="/assets/logo-id20.png" alt="ID20" style="height:46px;width:auto;display:block"><div class="t"><b>ID20</b><span>Jeu de rôle · Angers</span></div></a>'+
