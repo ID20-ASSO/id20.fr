@@ -11,7 +11,7 @@ window.CONFIG = {
   // URL de la Web App Apps Script (backend OTP + inscription).
   // Laisser "" tant que le backend n'est pas déployé : l'inscription affiche
   // « bientôt disponible » et le planning reste consultable.
-  BACKEND_URL: "https://script.google.com/macros/s/AKfycbxAsluPkatFrQ03v0UjEvgmYZ_UNHLy8_5K6ZUmz-ZTiMnNBaRLeMln9ptAh2FD41JZ/exec",
+  BACKEND_URL: "https://script.google.com/macros/s/AKfycbxxvf4vmpl9ZeU80nVWTiA0IK71wJsYIWWj8qv9KeSjCjplV2yffQXBRjeJMV1NN1yF/exec",
 
   // N'afficher que les soirées à venir (>= aujourd'hui) ?
   FUTURE_ONLY: true,
